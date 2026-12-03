@@ -135,6 +135,10 @@ python3 source/build_world.py source/agent-boardroom.html hooks/world.ts source/
 
 Sound files come from `source/make_sounds.py` (the page's own chiptune). Sound plays only where Claude Code has an audio player (macOS).
 
+## Crew figures
+
+A trial build of 3D-printable crew figures, in two styles with sketches and test STLs, lives in [`figures/`](figures/README.md). It is not part of the mod.
+
 ## Tests
 
 ```bash
