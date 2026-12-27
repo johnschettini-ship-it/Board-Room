@@ -1,10 +1,9 @@
 {
   "name": "digital-workplace",
-  "version": "0.13.1",
+  "version": "0.13.2",
   "description": "Docks the pixel-art Digital Workplace office beside the chat; the crew acts out Claude's real prompts, tool calls and turns.",
   "author": {
-    "name": "John Schettini",
-    "url": "https://github.com/johnschettini-ship-it"
+    "name": "John Von Claw Studio"
   },
   "license": "MIT",
   "homepage": "https://github.com/johnschettini-ship-it/Board-Room",
