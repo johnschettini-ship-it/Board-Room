@@ -2,7 +2,7 @@
 
 A Claude Code mod that docks the pixel-art Digital Workplace office as a pane beside the chat. The crew acts out what Claude really does: prompts, plans, tool calls, failures and the end of each turn.
 
-Created by **John Schettini** ([GitHub](https://github.com/johnschettini-ship-it)): the office art, the crew and the mod design.
+Created by **John Von Claw Studio**: the office art, the crew and the mod design.
 
 ![The Digital Workplace crew at work: briefing, research, build, QA, a bug hand-off, the town hall demo and the party](docs/preview.png)
 
@@ -143,7 +143,7 @@ claude plugin test .
 
 ## License
 
-MIT © 2026 John Schettini. See [LICENSE](LICENSE).
+MIT © 2026 John Von Claw Studio. See [LICENSE](LICENSE).
 
 ## Made by
 

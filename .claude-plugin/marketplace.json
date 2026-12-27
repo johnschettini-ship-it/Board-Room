@@ -1,8 +1,7 @@
 {
   "name": "board-room",
   "owner": {
-    "name": "John Schettini",
-    "url": "https://github.com/johnschettini-ship-it"
+    "name": "John Von Claw Studio"
   },
   "metadata": {
     "description": "Digital Workplace: a pixel-art office pane for Claude Code whose crew acts out your session."
